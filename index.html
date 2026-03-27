@@ -1,0 +1,113 @@
+<!-- Estrutura do documento HTML5 -->
+<!DOCTYPE html>
+<html lang="pt-br">
+<!-- Cabeçalho do documento -->
+
+<head>
+    <meta charset="UTF-8"> <!-- Define a codificação de caracteres -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Configura a viewport para responsividade -->
+    <title>Netflix</title> <!-- Título da página -->
+    <link rel="stylesheet" href="style.css"> <!-- Link para o arquivo CSS -->
+</head>
+<!-- Corpo da página -->
+
+<body>
+    <!-- Cabeçalho da página -->
+    <header>
+        <div class="header-content"> <!-- Container do cabeçalho -->
+            <h1>Netflix</h1> <!-- Título principal -->
+            <!-- Botão para alternar entre dark e light mode -->
+            <button id="theme-toggle" class="theme-toggle" aria-label="Alternar tema">
+                <!-- Ícone do sol para light mode -->
+                <span class="theme-icon">☀️</span>
+            </button>
+        </div>
+    </header>
+    <!-- Conteúdo principal -->
+    <main>
+        <h2>Quem está assistindo?</h2> <!-- Subtítulo -->
+        <!-- Seção para seleção de perfis -->
+        <section aria-label="Seleção de perfis">
+            <!-- Lista não ordenada de perfis -->
+            <ul class="profiles">
+                <!-- Item da lista para o primeiro perfil -->
+                <li class="profile">
+                    <a href="catalogo/catalogo.html" data-profile-name="Perfil 1" data-profile-img="assets/perfil-1.jpg">
+                        <!-- Botão para selecionar o perfil -->
+                    <button type="button" aria-label="Selecionar Perfil 1">
+                        <!-- Figura com imagem e legenda -->
+                        <figure>
+                            <img src="assets/perfil-1.jpg" alt="Avatar do Perfil 1"> <!-- Imagem do avatar -->
+                            <figcaption> Perfil 1</figcaption> <!-- Legenda do perfil -->
+                        </figure>
+                    </button>
+                    </a>
+                </li>
+
+                <!-- Item da lista para o segundo perfil -->
+                <li class="profile">
+                    <a href="catalogo/catalogo.html" data-profile-name="Perfil 2" data-profile-img="assets/perfil-2.jpg">
+                         <!-- Botão para selecionar o perfil -->
+                    <button type="button" aria-label="Selecionar Perfil 2">
+                        <!-- Figura com imagem e legenda -->
+                        <figure>
+                            <img src="assets/perfil-2.jpg" alt="Avatar do Perfil 2"> <!-- Imagem do avatar -->
+                            <figcaption>Perfil 2</figcaption> <!-- Legenda do perfil -->
+                        </figure>
+                    </button>
+                    </a>
+                </li>
+                
+                <!-- Item da lista para o terceiro perfil -->
+                <li class="profile">
+                    <a href="catalogo/catalogo.html" data-profile-name="Perfil 3" data-profile-img="assets/perfil-3.jpg">
+                        <!-- Botão para selecionar o perfil -->
+                        <button type="button" aria-label="Selecionar Perfil 3">
+                            <!-- Figura com imagem e legenda -->
+                            <figure>
+                                <img src="assets/perfil-3.jpg" alt="Avatar do Perfil 3"> <!-- Imagem do avatar -->
+                                <figcaption>Perfil 3</figcaption> <!-- Legenda do perfil -->
+                            </figure>
+                        </button>
+                    </a>
+                </li>
+                <!-- Item da lista para o quarto perfil -->
+                <li class="profile">
+                    <a href="catalogo/catalogo.html" data-profile-name="Perfil 4" data-profile-img="assets/perfil-4.jpg">
+                        <!-- Botão para selecionar o perfil -->
+                        <button type="button" aria-label="Selecionar Perfil 4">
+                            <!-- Figura com imagem e legenda -->
+                            <figure>
+                                <img src="assets/perfil-4.jpg" alt="Avatar do Perfil 4"> <!-- Imagem do avatar -->
+                                <figcaption>Perfil 4</figcaption> <!-- Legenda do perfil -->
+                            </figure>
+                        </button>
+                    </a>
+                </li>
+                <!-- Item da lista para o quinto perfil -->
+                <li class="profile">
+                    <a href="catalogo/catalogo.html" data-profile-name="Perfil 5" data-profile-img="assets/perfil-5.jpg">
+                        <!-- Botão para selecionar o perfil -->
+                        <button type="button" aria-label="Selecionar Perfil 5">
+                            <!-- Figura com imagem e legenda -->
+                            <figure>
+                                <img src="assets/perfil-5.jpg" alt="Avatar do Perfil 5"> <!-- Imagem do avatar -->
+                                <figcaption>Perfil 5</figcaption> <!-- Legenda do perfil -->
+                            </figure>
+                        </button>
+                    </a>
+                </li>
+            </ul>
+        </section>
+    </main>
+    <!-- Rodapé da página -->
+    <footer>
+        <small>© 2026 Netflix</small> <!-- Texto de copyright -->
+    </footer>
+    <!-- Link para o arquivo JavaScript do Catalogo-->
+    <script src="script.js"></script> <!-- Script para gerenciar temas e interatividades -->
+    <!-- Link para o arquivo JavaScript do Index-->
+    <script src="js/index.js"></script>
+</body>
+</html>
